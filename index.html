@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Route - E-Waste Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <h1 class="logo">🌱 E-Route</h1>
+            <nav class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#encyclopedia" class="nav-link">Encyclopedia</a>
+                <a href="#recycling" class="nav-link">Recycling Centers</a>
+                <a href="#tasks" class="nav-link">Tasks & Calendar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home">
+            <div class="hero-section">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>Your Guide to Responsible E-Waste Disposal</h1>
+                        <p>Find out how to properly recycle and manage your old electronics to protect the environment.</p>
+                    </div>
+                    <div class="search-container">
+                        <input type="text" id="searchInput" placeholder="Search for an e-waste item (e.g., Laptop, TV)...">
+                        <button class="search-btn">Search</button>
+                    </div>
+
+                    <div class="stats-container">
+                        <div class="stat-card">
+                            <div class="stat-icon">♻️</div>
+                            <h3>1.5M+</h3>
+                            <p>Tons Recycled Annually</p>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🏢</div>
+                            <h3>120+</h3>
+                            <p>Certified Recycling Centers</p>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">📱</div>
+                            <h3>30+</h3>
+                            <p>Reusable E-Waste Items</p>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+        </section>
+
+        <section id="encyclopedia">
+            <div class="container">
+                <h2 class="section-title">The E-Waste Encyclopedia</h2>
+                <p>Browse our comprehensive list of electronic devices and learn how to dispose of them responsibly.</p>
+                <div class="search-filter-section">
+                    <input type="text" id="searchInput" placeholder="Search for an e-waste item...">
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="computers">Computers & IT</option>
+                        <option value="mobile">Mobile Devices</option>
+                        <option value="entertainment">Entertainment</option>
+                        <option value="office">Office Equipment</option>
+                    </select>
+                    <select id="impactFilter">
+                        <option value="all">All Impacts</option>
+                        <option value="critical">Critical Impact</option>
+                        <option value="high">High Impact</option>
+                        <option value="medium">Medium Impact</option>
+                        <option value="low">Low Impact</option>
+                    </select>
+                    <button class="btn-primary">Search</button>
+                </div>
+                <div class="items-grid" id="itemsGrid">
+                    <div class="e-waste-item">
+                        <h3>Laptop Computer</h3>
+                        <p>A portable personal computer containing a battery, screen, and valuable metals.</p>
+                    </div>
+                    <div class="e-waste-item">
+                        <h3>Smartphone</h3>
+                        <p>A mobile device containing precious metals, plastics, and a lithium-ion battery.</p>
+                    </div>
+                    <div class="e-waste-item">
+                        <h3>Flat Screen TV</h3>
+                        <p>Modern televisions with LCD or LED panels, containing glass and circuit boards.</p>
+                    </div>
+                    <div class="e-waste-item">
+                        <h3>Microwave Oven</h3>
+                        <p>A household appliance that uses electromagnetic waves to heat food.</p>
+                    </div>
+                    <div class="e-waste-item">
+                        <h3>Router</h3>
+                        <p>A networking device that forwards data packets between computer networks.</p>
+                    </div>
+                    <div class="e-waste-item">
+                        <h3>Keyboard</h3>
+                        <p>An input device used to enter characters and functions into a computer.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="recycling">
+            <div class="container">
+                <h2 class="section-title">♻️ E-Waste Recycling Centers</h2>
+                <p>Discover local centers that accept electronic waste for safe and proper recycling.</p>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        Map goes here<br>(e.g., from Google Maps API)
+                    </div>
+                </div>
+                <div class="recycling-centers-grid" id="centersList">
+                    <div class="center-card">
+                        <h3>Eco-Recycle Solutions</h3>
+                        <p>123 Green Street, Davao City</p>
+                        <p>Accepts: Computers, TVs, Batteries</p>
+                    </div>
+                    <div class="center-card">
+                        <h3>Davao E-Waste Hub</h3>
+                        <p>456 Clean Avenue, Davao City</p>
+                        <p>Accepts: Mobile Phones, Chargers, Cords</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tasks">
+            <div class="container">
+                <div class="tasks-container">
+                    <h2>My Disposal Checklist</h2>
+                    <div class="task-input-group">
+                        <input type="text" id="taskInput" placeholder="Add a new disposal task...">
+                        <button class="btn-primary">Add Task</button>
+                    </div>
+                    <div class="tasks-list" id="tasksList">
+                        <li>Recycle old smartphone</li>
+                        <li>Drop off laptop at center</li>
+                    </div>
+                </div>
+
+                <div class="calendar-container">
+                    <div class="calendar-header-nav">
+                        <button class="calendar-nav-btn">Prev</button>
+                        <h2 id="currentMonth"></h2>
+                        <button class="calendar-nav-btn">Next</button>
+                    </div>
+                    <div class="calendar-grid" id="calendarGrid">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 E-Route. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
